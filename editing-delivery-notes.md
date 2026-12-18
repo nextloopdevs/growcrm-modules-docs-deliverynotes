@@ -19,7 +19,7 @@ The editor opens straight after you create a delivery note. To edit one later, o
 
 | Part | How |
 |---|---|
-| **Lines** | Click **New Blank Line**, or add lines from your **Product Item** or **Product Category** lists. Edit the **Description**, **Qty** and **Unit**, or delete a line. |
+| **Lines** | Click **New Line**, or add lines from your **Product Item** or **Product Category** lists. Edit the **Description**, **Qty** and **Unit**, or delete a line. |
 | **Delivery Note Date** | In the details at the top. |
 | **Received By**, **Date Received**, **Receiver Comments** | The receipt details. See **[Receipt and sign-off](/receipt-and-sign-off)**. |
 | **Notes** | Internal notes for your team. They are not shown to the client, on the public link or in the PDF. |
