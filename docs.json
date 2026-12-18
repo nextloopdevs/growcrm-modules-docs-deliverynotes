@@ -1,0 +1,31 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - Delivery Notes",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started"
+        ]
+      },
+      {
+        "group": "Delivery Notes",
+        "pages": [
+          "creating-delivery-notes",
+          "editing-delivery-notes",
+          "receipt-and-sign-off",
+          "linking-invoices",
+          "delivery-notes-list",
+          "sharing-and-pdf"
+        ]
+      }
+    ]
+  }
+}
